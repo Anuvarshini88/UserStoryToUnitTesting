@@ -9,9 +9,13 @@
   ],
   "scripts": {
     "dev": "concurrently \"npm run dev --workspace=backend\" \"npm run dev --workspace=frontend\"",
-    "typecheck": "npm run typecheck --workspaces"
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "vitest run"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "@testing-library/react": "^16.3.0",
+    "concurrently": "^8.2.2",
+    "jsdom": "^25.0.1",
+    "vitest": "^4.1.12"
   }
 }
